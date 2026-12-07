@@ -1,0 +1,25 @@
+# Local datasets and downloaded training data
+**/data/raw/
+**/data/processed/
+**/data/train/
+**/data/validation/
+**/data/val/
+**/data/test/
+**/data/images/
+**/data/labels/
+**/datasets/
+**/workshop-chihuahua-vs-muffin/
+
+# Generated training outputs and model weights
+**/runs/
+**/weights/
+*.pt
+*.pth
+*.onnx
+
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
