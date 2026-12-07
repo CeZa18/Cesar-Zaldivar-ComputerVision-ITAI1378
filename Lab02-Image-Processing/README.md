@@ -1,18 +1,34 @@
-# Lab 02 - Image Processing
+# Lab 02 — Image Processing: From Pixels to Perception
 
-This lab explores digital images as arrays and applies basic and advanced
-image-processing operations, including RGB and grayscale inspection, point
-operations, neighborhood filtering, histogram analysis, geometric
-transformations, HSV hue shifting, thresholding, and a sepia color transform.
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CeZa18/Cesar-Zaldivar-ComputerVision-ITAI1378/blob/main/Lab02-Image-Processing/L02_Zaldivar_Cesar_ITAI1378.ipynb)
 
-## Notebook
+## Problem Statement
+Before a computer can "see," an image has to become numbers. In this lab I explored how digital images are stored as pixel matrices and how classical image operations change them.
 
-- [L02_Zaldivar_Cesar_ITAI1378.ipynb](L02_Zaldivar_Cesar_ITAI1378.ipynb)
-
-The notebook includes sample-image processing and saved cell outputs. Run it
-from top to bottom to reproduce the examples in the current environment.
+## Approach
+- Loaded images and inspected them as NumPy arrays (shape, data type, pixel values).
+- Applied image-processing operations with OpenCV and Pillow: Not documented in the available course artifacts..
+- Visualized each step side by side with Matplotlib.
 
 ## Results
+![Before and after transformations](results/transformations.png)
 
-The `results/` folder is available for exported figures or other lab
-artifacts. The current examples are contained in the notebook.
+Not documented in the available course artifacts.
+
+## Key Findings
+- An image is just a grid of numbers, and every transformation is math applied to that grid.
+- Not documented in the available course artifacts.
+
+## Technologies Used
+Python, OpenCV, Pillow, NumPy, Matplotlib, Google Colab.
+
+## Data
+Not documented in the available course artifacts.
+
+## How to Run
+1. Click the **Open in Colab** badge above.
+2. Not documented in the available course artifacts.
+3. Select **Runtime → Run all**.
+
+---
+[← Back to course overview](../README.md)
