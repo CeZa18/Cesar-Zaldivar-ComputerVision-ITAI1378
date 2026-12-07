@@ -24,19 +24,20 @@ Easy Pantry turns a phone photo of a pantry into an inventory report. I trained 
 | Lab | Topic | Highlight |
 |-----|-------|-----------|
 | [Lab 02](Lab02-Image-Processing/README.md) | Image Processing: From Pixels to Perception | Images as matrices and classical transformations with OpenCV and Pillow |
-| [Lab 03](Lab03-Classical-Computer-Vision/README.md) | Classical Computer Vision & ML | HOG + SVM reached 0.963 validation accuracy on Olivetti Faces [TODO: verify] |
-| [Lab 04](Lab04-Neural-Network-Classifier/README.md) | Chihuahua vs. Muffin Neural-Network Classifier | [TODO: add accuracy] |
-| [Lab 05](Lab05-Chihuahua-Muffin-CNN/README.md) | Chihuahua vs. Muffin CNN | CNN compared with Lab 04's network [TODO: add accuracy] |
+| [Lab 03](Lab03-Classical-Computer-Vision/README.md) | Classical Computer Vision & ML | HOG + SVM reached 0.963 validation accuracy on Olivetti Faces Not documented in the available course artifacts. |
+| [Lab 04](Lab04-Neural-Network-Classifier/README.md) | Chihuahua vs. Muffin Neural-Network Classifier | Not documented in the available course artifacts. |
+| [Lab 05](Lab05-Chihuahua-Muffin-CNN/README.md) | Chihuahua vs. Muffin CNN | CNN compared with Lab 04's network Not documented in the available course artifacts. |
 | [Lab 06](Lab06-Detection-and-Segmentation/README.md) | Object Detection & Segmentation | Pretrained YOLO and SAM; the starting point for Easy Pantry |
 | [Lab 08](Lab08-Vision-Transformers-and-VLMs/README.md) | Vision Transformers & VLMs | Testing when SmolVLM's image answers can be trusted |
 | [Final Project](Final-Project-Easy-Pantry/README.md) | Easy Pantry | Custom YOLO11n pantry detector, mAP50 0.758 |
 
+> Not documented in the available course artifacts.
 
 ## AI Usage Disclosure
-I used AI assistants as a learning and documentation aid during this course. Details are in my [AI usage log](Final-Project-Easy-Pantry/docs/AI_usage_log.md). [TODO: confirm the log's location after reorganizing.]
+I used AI assistants as a learning and documentation aid during this course. Details are in my [AI usage log](Final-Project-Easy-Pantry/docs/AI_usage_log.md). Not documented in the available course artifacts.
 
 ## Contact
-- **Email:** [cesar.zaldivar18@gmail.com](cesar.zaldivar18@gmail.com)
-- **LinkedIn:** [linkedin.com/in/cesar-zaldivar-digital-wizard](linkedin.com/in/cesar-zaldivar-digital-wizard)
+- **Email:** Not documented in the available course artifacts.
+- **LinkedIn:** Not documented in the available course artifacts.
 - **GitHub:** [github.com/CeZa18](https://github.com/CeZa18)
 
